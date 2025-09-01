@@ -134,6 +134,6 @@ This project is licensed under **MIT License**. See the `LICENSE` file for detai
 
 
 ## Contact
-Author: Kourosh Beheshtinejad
-Email: [kouroshbnj@gmail.com](mailto:kouroshbnj@gmail.com)
-Github: https://github.com/KouroshBeheshtinejad
+- Author: Kourosh Beheshtinejad
+- Email: [kouroshbnj@gmail.com](mailto:kouroshbnj@gmail.com)
+- Github: https://github.com/KouroshBeheshtinejad
