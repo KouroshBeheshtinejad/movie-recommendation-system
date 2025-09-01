@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+.venv/
+.env/
+ENV/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Ignore model files
+models/
+*.pkl
+*.h5
+*.pt
+*.ckpt
+*.joblib
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store

@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+scikit-learn
+implicit
+fastapi
+uvicorn
+matplotlib
+seaborn
+pickle
